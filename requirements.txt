@@ -1,0 +1,9 @@
+# VisionGuard requirements  (recommended: Python 3.10, 3.11 or 3.12 on Windows)
+# PyTorch is installed automatically together with ultralytics.
+
+ultralytics>=8.3.0,<9.0     # YOLO object detection
+opencv-python>=4.8.0        # image and video processing
+streamlit>=1.40.0,<2.0      # web interface
+numpy>=1.24.0               # array maths
+pandas>=2.0.0               # result tables
+imageio-ffmpeg>=0.5.1       # converts processed video so the browser can play it
